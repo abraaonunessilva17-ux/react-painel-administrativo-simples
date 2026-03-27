@@ -1,0 +1,38 @@
+.navegation {
+    display: flex;
+    flex-direction: row;
+    position: relative; /*Isso ajuda o botão "Sair" a se afastar um pouco mais dos outros.*/
+}
+
+.links a {
+    text-decoration: none;
+    color: gray;
+    margin-right: 10px;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 8px;
+    font-weight: 500;
+    border: solid 2px gray;
+}
+
+.links a:hover {
+    background-color: gray;
+    border: solid 2px white;
+    color: white;
+}
+
+.navegation button {
+    padding: 5px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: solid 2px gray;
+    margin-top: -4px;
+    position: absolute; /*Isso ajuda o botão "Sair" a se afastar um pouco mais dos outros.*/
+    left: 110%;
+    width: 60px;
+}
+
+.navegation button:hover {
+    background-color: black;
+    color: white;
+}

@@ -60,5 +60,8 @@ export default function Layout() {
 
 //11°) Daí tivemos que criar no componente Nav.jsx que já tínhamos, o botão de "Sair". Para que não estivéssemos mais logados, por isso tivemos que usar lá também o {useNavigate}. Fizemos de tal forma que quando clicamos no botão somos deslogados e automaticamente redirecionados para "home".
 
+//12°) Depois fizemos o css do projeto.
+
+//13°) Importamos o fontAwesome e usamos ele nas páginas onde iríamos precisar, ou seja a maior parte em Lista.jsx. OBS: Quando for importar os ícones que vai usar no componente, você precisa antes descobrir o nome do ícone (geralmente 'faAlgumacoisa') e inserir no import junto com os outros que vai usar.
 
 

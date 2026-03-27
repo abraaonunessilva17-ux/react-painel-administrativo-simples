@@ -93,9 +93,10 @@ const [lista, setLista] = useState([]); //Estado que guarda a lista.
 
   return (
     <div>
-       <h1>TESTE PRODUCTS</h1>
-       <p>Abaixo temos o CRUD de produtos.</p>
+       <h1>Products</h1>
        <hr />
+       <p>Abaixo temos o CRUD de produtos.</p>
+       <br />
        <Form digitado={digitado} setDigitado={setDigitado} enviar={enviarTextoDigitadoParaLista} erro={erro} editandoId={editandoId} mostrar={mostrarDigitoNoInput}/> {/*Essas são todas as 'props' que estamos mandando para o componente Form.jsx, pois ele precisará puxar para ele esses dados. */}
 
        <Lista lista={lista} remover={removerProdutoDaLista} editar={editarProdutoDaLista}/> {/*Essas são todas as 'props' que estamos mandando para o componente Lista.jsx, pois ele precisará puxar para ele esses dados.*/}

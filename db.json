@@ -1,28 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Papel a3 Canson",
-      "id": "KLRa_PDyvTI"
+      "nome": "Carregador Samsung",
+      "id": "MVAi53lqWqk"
     },
     {
-      "nome": "Samsung A30",
-      "id": "zAZcvkxbEPU"
-    },
-    {
-      "nome": "Iphone 10",
-      "id": "LI8FcGozfw0"
-    },
-    {
-      "nome": "Iphone 13",
-      "id": "eM8VEPtgPeo"
-    },
-    {
-      "nome": "Celular Iphone 14",
-      "id": "DxTOTYU_hF8"
-    },
-    {
-      "id": "8VivAQzqSrQ",
-      "nome": "Guia Ilustrado da Zahar Astronomia"
+      "nome": "Controle Universal 2",
+      "id": "k9qsILGqCWw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

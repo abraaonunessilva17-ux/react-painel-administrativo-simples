@@ -1,0 +1,106 @@
+.layout { /*Isso ajuda a organizar o header no topo, e a deixar o main com o conteúdo ocupando todo o espaço disponível.*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /*Ocupa toda a tela.*/
+}
+
+.topo {
+    background-color: rgb(30, 207, 124);
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    position: relative; /*Isso vai ajudar a deixar o menu Nav no centro da tela.*/
+    height: 40px;
+    border-bottom: 10px white solid;
+}
+
+.topo nav { /*Para deixar o menu Nav no centro da header.*/
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: -10px;
+}
+
+main { /*Isso está ajustando a tag main que é a que recebe todo o Outlet/conteúdo das páginas.*/
+    flex: 1; /*Faz o meio crescer e empura o footer para o fim da página.*/
+    background-color: rgb(248, 248, 248);
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+main input { /*Isso é para ajustar o input do componente Form.jsx.*/
+    border: solid 2px black;
+    border-radius: 8px;
+    padding: 3px;
+}
+
+main .add { /*Isso é pra ajustar o botão "adicionar" do componente Form.jsx.*/
+    background-color: rgb(30, 207, 124);
+    font-weight: 600;
+    font-family: unset; /*Isso tira a fonte que coloquei para todos os botões dentro de 'main', para que esse botão tenha a fonte normal.*/
+    color: white;
+    border: solid 2px black;
+}
+
+main .add:hover {
+    background-color: rgb(22, 145, 87);
+}
+
+main ul { /*Aqui estamos editando a tag ul que recebe os produtos do CRUD.*/
+    list-style-type: none;
+    /*border: solid 2px gray;*/
+    border-radius: 8px;
+    padding-bottom: 20px;
+    padding-top: 5px;
+    background-color: rgb(248, 248, 228);
+    border: solid 1px rgb(245, 245, 161);
+}
+
+main button { /*Estamos editando os botões do CRUD da lista.*/
+    margin-left: 15px;
+    margin-right: -10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 2px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family:'Courier New', Courier, monospace; /*Trocamos a fonte dos botões.*/
+    font-size: 16px;
+}
+
+main li { /*Estamos editando as tags li que representam cada produto.*/
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace; /*Trocamos a fonte dos produtos.*/
+}
+
+main .remover { /*Estamos editando os botões remover da lista.*/
+    background-color: red;
+    color: white;
+}
+
+main .remover:hover {
+    background-color: orange;
+}
+
+main .editar { /*Estamos editando os botões editar da lista.*/
+    background-color: rgb(30, 207, 124);
+    color: white;
+}
+
+main .editar:hover {
+    background-color: rgb(22, 145, 87);
+}
+
+.layout footer {
+    background-color: rgb(236, 236, 236);
+    border-top: 5px rgb(30, 207, 124) solid;
+    height: 40px;
+    padding-top: 15px;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
